@@ -1,0 +1,7 @@
+still-*.png
+_audio.wav
+*.wav
+render/
+*.tmp
+__pycache__/
+*.log
